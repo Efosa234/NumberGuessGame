@@ -1,0 +1,3 @@
+# Maven and IDE ignores
+target/
+*.class
